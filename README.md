@@ -1,5 +1,13 @@
 # House Price Prediction
 
+<p align="center">
+  <img src="./docs/readme-hero.svg" width="100%" alt="House Price Prediction — Linear regression from first principles" />
+</p>
+
+<p align="center">
+  <a href="#overview">Overview</a> &nbsp;·&nbsp; <a href="#technology-stack">Technology Stack</a> &nbsp;·&nbsp; <a href="#getting-started">Getting Started</a> &nbsp;·&nbsp; <a href="#project-structure">Project Structure</a>
+</p>
+
 **A from-scratch linear regression experiment in Python.**
 
 ## Overview
